@@ -27,28 +27,35 @@ wiki — don't substitute one for the other:
   Harness, Green, M"). Items are what actually get rented — orders always
   reference items, never products directly.
 
-## Wiki overview
+# Wiki overview
 
 ### Architecture
-- **Domain Model & Order Lifecycle** — roles and the order lifecycle from
-  request to return.
-- **Database Schema** — the current schema and design rationale.
-- **Styling & Theme Tokens** — the semantic color-token system and rules
-  for using it.
-- **Auth & Roles** — bloc OAuth login and the moderator/admin role gate.
+- [[Domain Model & Order Lifecycle|Domain-Model-and-Order-Lifecycle]] — roles
+  and the order lifecycle from request to return.
+- [[Database Schema|Database-Schema]] — the current schema and design
+  rationale.
+- [[Styling & Theme Tokens|Styling-and-Theme-Tokens]] — the semantic
+  color-token system and rules for using it.
+- [[Auth & Roles|Auth-and-Roles]] — bloc OAuth login and the
+  moderator/admin role gate.
 
 ### Features
-- **Cart & Checkout** — the cookie-based cart and reservation flow.
-- **Moderator Flow** — retrieve, confirm, and review pages for handing out
-  and checking in gear.
-- **Dynamic Wizard** — the admin product/item creation wizard.
-- **Rentable Sets** — bundling multiple items into one rentable set.
-- **Bloc API Integration** — how Boden talks to bloc for membership and
-  auth data.
+- [[Cart & Checkout|Cart-and-Checkout]] — the cookie-based cart and
+  reservation flow.
+- [[Moderator Flow|Moderator-Flow]] — review, retrieve, confirm, and
+  return pages for handing out and checking in gear.
+- [[Dynamic Wizard|Dynamic-Wizard]] — the admin product/item creation
+  wizard.
+- [[Icon System|Icon-System]] — the icon library and morphing icons used
+  across the wizard.
+- [[Bloc API Integration|Bloc-API-Integration]] — how Boden talks to bloc
+  for membership and auth data.
 
 ### Workflow
-- **Contributing** — worktrees, branching, and PR conventions.
-- **Task Tracking** — how work items are tracked as GitHub issues.
+- [[Contributing|Contributing]] — worktrees, branching, and PR conventions.
+- [[Task Tracking|Task-Tracking]] — how work items are tracked as GitHub
+  issues.
+- [[Deployment|Deployment]] — VPS deployment and go-live checklist.
 
-*Pages marked in-progress reflect features still being built; check the
-page itself for current status.*
+*Pages marked in-progress or planned reflect features still being built;
+check the page itself for current status.*
