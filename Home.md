@@ -36,6 +36,8 @@ wiki — don't substitute one for the other:
   rationale.
 - [[Styling & Theme Tokens|Styling-and-Theme-Tokens]] — the semantic
   color-token system and rules for using it.
+- [[Layout & Spacing|Layout-and-Spacing]] — spacing tokens, control
+  sizes, and the shared page/card/form primitives for building UI.
 - [[Auth & Roles|Auth-and-Roles]] — bloc OAuth login and the
   moderator/admin role gate.
 

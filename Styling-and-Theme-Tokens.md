@@ -2,6 +2,8 @@
 
 The project uses a semantic color token system (introduced in issue #67, dark mode in issue #68) instead of raw Tailwind palette classes (`gray-500`, `bg-white`, `border-slate-200`, ...). **Any new UI component or page must use these tokens, not hardcoded Tailwind colors** — hardcoded colors don't react to dark mode.
 
+This page covers colors. Spacing, control sizes and the shared layout primitives (`ui/Page`, `ui/Card`, ...) are on [[Layout & Spacing|Layout-and-Spacing]].
+
 ## Where it's defined
 
 `src/styles/global.css` defines two layers:
